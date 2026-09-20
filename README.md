@@ -1,3 +1,5 @@
+![Power BI Analytics Portfolio](https://github.com/Get-AZ/Power-BI-Analytics-Portfolio/blob/main/PowerBI.png?raw=true)
+
 # Power BI Analytics Portfolio
 
 Power BI projects by **Getamesay Zegeye**, demonstrating interactive dashboard development, data modeling, business measures, filtering, bookmarks, and analytical reporting.
