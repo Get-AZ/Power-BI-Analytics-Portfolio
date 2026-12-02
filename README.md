@@ -4,6 +4,31 @@
 
 Power BI projects by **Getamesay Zegeye**, demonstrating interactive dashboard development, data modeling, business measures, filtering, bookmarks, and analytical reporting.
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Mobile usage data"]
+  N2["Mobile data analysis"]
+  N3["Power BI report views"]
+  N4["Sales transactions and dimensions"]
+  N5["Sales semantic model"]
+  N6["Revenue and profit measures"]
+  N7["Purchase orders and supplier dimensions"]
+  N8["Procurement semantic model"]
+  N9["Spend and order measures"]
+  N1 --> N2
+  N2 --> N3
+  N4 --> N5
+  N5 --> N6
+  N6 --> N3
+  N7 --> N8
+  N8 --> N9
+  N9 --> N3
+```
+
+The three report packages support separate analyses and share Power BI as the presentation layer.
+
 ## Projects
 
 ### 1. Mobile Data Analysis
