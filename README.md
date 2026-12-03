@@ -8,26 +8,24 @@ Power BI projects by **Getamesay Zegeye**, demonstrating interactive dashboard d
 
 ```mermaid
 flowchart TD
-  N1["Mobile usage data"]
-  N2["Mobile data analysis"]
-  N3["Power BI report views"]
-  N4["Sales transactions and dimensions"]
-  N5["Sales semantic model"]
-  N6["Revenue and profit measures"]
-  N7["Purchase orders and supplier dimensions"]
-  N8["Procurement semantic model"]
-  N9["Spend and order measures"]
+  N1["Mobile product specifications and prices"]
+  N2["Compare brands, launch years, hardware, and prices"]
+  N3["Explore the mobile market report"]
+  N4["Sales transactions and reporting dimensions"]
+  N5["Model sales and calculate revenue, profit, and quantity measures"]
+  N6["Explore the sales report by time, state, and product"]
+  N7["Purchase orders and supplier information"]
+  N8["Calculate purchase totals, order status, and quantities"]
+  N9["Explore the procurement report by supplier, package, and date"]
   N1 --> N2
   N2 --> N3
   N4 --> N5
   N5 --> N6
-  N6 --> N3
   N7 --> N8
   N8 --> N9
-  N9 --> N3
 ```
 
-The three report packages support separate analyses and share Power BI as the presentation layer.
+Each Power BI workbook serves a separate analysis. The mobile report compares product characteristics and prices across currencies. The sales report presents revenue and profit measures, while the procurement report tracks orders, quantities, and supplier activity.
 
 ## Projects
 
