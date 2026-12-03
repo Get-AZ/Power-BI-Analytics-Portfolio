@@ -8,21 +8,17 @@ Power BI projects by **Getamesay Zegeye**, demonstrating interactive dashboard d
 
 ```mermaid
 flowchart TD
-  N1["Mobile product specifications and prices"]
-  N2["Compare brands, launch years, hardware, and prices"]
-  N3["Explore the mobile market report"]
-  N4["Sales transactions and reporting dimensions"]
-  N5["Model sales and calculate revenue, profit, and quantity measures"]
-  N6["Explore the sales report by time, state, and product"]
-  N7["Purchase orders and supplier information"]
-  N8["Calculate purchase totals, order status, and quantities"]
-  N9["Explore the procurement report by supplier, package, and date"]
+  N1["`**Open a report in Power BI Desktop**
+The portfolio contains three independent reports with different source data.`"]
+  N2["`**Analyze the mobile device market**
+A Power BI report compares products by manufacturer, launch year, specifications, and prices across currencies.`"]
+  N3["`**Analyze revenue and profit**
+A Power BI report uses sales transactions and dimensions to compare revenue, profit, and quantity by period, state, and product.`"]
+  N4["`**Analyze purchase orders and supplier activity**
+A Power BI report summarizes purchasing totals, order status, and quantities by supplier, package, and date.`"]
   N1 --> N2
-  N2 --> N3
-  N4 --> N5
-  N5 --> N6
-  N7 --> N8
-  N8 --> N9
+  N1 --> N3
+  N1 --> N4
 ```
 
 Each Power BI workbook serves a separate analysis. The mobile report compares product characteristics and prices across currencies. The sales report presents revenue and profit measures, while the procurement report tracks orders, quantities, and supplier activity.
