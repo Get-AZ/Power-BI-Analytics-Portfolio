@@ -6,20 +6,7 @@ Power BI projects by **Getamesay Zegeye**, demonstrating interactive dashboard d
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-  N1["`**Open a report in Power BI Desktop**
-The portfolio contains three independent reports with different source data.`"]
-  N2["`**Analyze the mobile device market**
-A Power BI report compares products by manufacturer, launch year, specifications, and prices across currencies.`"]
-  N3["`**Analyze revenue and profit**
-A Power BI report uses sales transactions and dimensions to compare revenue, profit, and quantity by period, state, and product.`"]
-  N4["`**Analyze purchase orders and supplier activity**
-A Power BI report summarizes purchasing totals, order status, and quantities by supplier, package, and date.`"]
-  N1 --> N2
-  N1 --> N3
-  N1 --> N4
-```
+![Power BI Analytics Portfolio system architecture](docs/readme-system-architecture.svg)
 
 Each Power BI workbook serves a separate analysis. The mobile report compares product characteristics and prices across currencies. The sales report presents revenue and profit measures, while the procurement report tracks orders, quantities, and supplier activity.
 
